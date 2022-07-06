@@ -24,7 +24,6 @@ Application using Flask
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| name | string | not null, unique|
 | userId | integer | not null, fk |
 | caption | varchar | not null |
 
