@@ -26,6 +26,8 @@ Application using Flask
 | id | integer | not null, primary key |
 | userId | integer | not null, fk |
 | caption | varchar | not null |
+| createdAt | DateTime | not null |
+| updatedAt | DateTime | not null |
 
 * `userId` references `users` table
 
@@ -54,6 +56,8 @@ Application using Flask
 | user_id | integer | not null, fk |
 | photo_id | integer | not null, fk |
 | comments | string | not null |
+| createdAt | DateTime | not null |
+| updatedAt | DateTime | not null |
 
 * `user_id` references `users` table
 * `photo_id` references `Photos` table
